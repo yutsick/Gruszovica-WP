@@ -1,0 +1,131 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "white",
+					"color": "#FFFCF6",
+					"name": "White"
+				},
+				{
+					"slug": "text",
+					"color": "#444444",
+					"name": "Text"
+				},
+				{
+					"slug": "green-darkest",
+					"color": "#0A2A15",
+					"name": "Green Darkest"
+				},
+				{
+					"slug": "green-dark",
+					"color": "#11432E",
+					"name": "Green Dark"
+				},
+				{
+					"slug": "green",
+					"color": "#25583F",
+					"name": "Green"
+				},
+				{
+					"slug": "green-light",
+					"color": "#69471B",
+					"name": "Green Light"
+				},
+				{
+					"slug": "gold-lightest",
+					"color": "#F2EADC",
+					"name": "Gold Lightest"
+				},
+				{
+					"slug": "gold-light",
+					"color": "#EED0A0",
+					"name": "Gold Light"
+				},
+				{
+					"slug": "gold",
+					"color": "#D2873C",
+					"name": "Gold"
+				},
+				{
+					"slug": "gold-dark",
+					"color": "#B7822F",
+					"name": "Gold Dark"
+				},
+				{
+					"slug": "gold-darkest",
+					"color": "#593F1C",
+					"name": "Gold Darkest"
+				}
+			],
+			"gradients": [
+				{
+					"slug": "green-horizontal",
+					"name": "Green Gradient Horizontal",
+					"gradient": "linear-gradient(90deg, #11432E 0%, #25583F 68.75%)"
+				},
+				{
+					"slug": "gold-diagonal",
+					"name": "Gold Gradient Diagonal",
+					"gradient": "linear-gradient(158.98deg, #EBA043 43.16%, #BA7E14 63.84%, #7D4D04 82.87%)"
+				}
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"slug": "geologica",
+					"name": "Geologica",
+					"fontFamily": "Geologica, sans-serif"
+				}
+			],
+			"fontSizes": [
+				{
+					"slug": "h1",
+					"name": "Heading 1",
+					"size": "45px",
+					"lineHeight": "1.2"
+				},
+				{
+					"slug": "h2",
+					"name": "Heading 2",
+					"size": "42px",
+					"lineHeight": "1.2"
+				},
+				{
+					"slug": "h3",
+					"name": "Heading 3",
+					"size": "32px",
+					"lineHeight": "1.2"
+				},
+				{
+					"slug": "h4",
+					"name": "Heading 4",
+					"size": "21px",
+					"lineHeight": "1.2"
+				},
+				{
+					"slug": "body",
+					"name": "Body",
+					"size": "16px",
+					"lineHeight": "1.5"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "40rem",
+			"wideSize": "60rem"
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--geologica)"
+		},
+		"color": {
+			"text": "var(--wp--preset--color--text)",
+			"background": "var(--wp--preset--color--white)"
+		}
+	}
+}

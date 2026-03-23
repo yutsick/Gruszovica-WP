@@ -1,0 +1,797 @@
+/**
+ * Custom styles to immediately follow Tailwind’s `utilities` layer
+ *
+ * Add your own utility classes to this theme. Complex utility classes should
+ * be added using Tailwind’s plugin system:
+ *
+ * https://tailwindcss.com/docs/adding-custom-styles#adding-custom-utilities
+ */
+/* Complex Map Legend */
+
+/* Mobile legend animation */
+@media (max-width: 767px) {
+    .map-legend {
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .map-legend.legend-open {
+        transform: translateY(0) !important;
+    }
+}
+
+/* Legend item hover effect */
+.legend-category li {
+    transition: all 0.2s ease;
+}
+
+.legend-category li:hover {
+    padding-left: 0.5rem;
+}
+
+/* Map toggle button pulse effect */
+#map-legend-toggle {
+    animation: pulse-shadow 2s infinite;
+}
+
+@keyframes pulse-shadow {
+
+    0%,
+    100% {
+        box-shadow: 0 4px 20px rgba(210, 135, 60, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 4px 30px rgba(210, 135, 60, 0.6);
+    }
+}
+
+/* Smooth icon transition */
+.map-legend-icon,
+.map-legend-close {
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+#map-legend-toggle:active {
+    transform: scale(0.95) translateX(-50%);
+}
+
+/* Scrollbar for mobile legend */
+.map-legend {
+    scrollbar-width: thin;
+    scrollbar-color: #D2873C #25583F;
+}
+
+.map-legend::-webkit-scrollbar {
+    width: 6px;
+}
+
+.map-legend::-webkit-scrollbar-track {
+    background: #25583F;
+}
+
+.map-legend::-webkit-scrollbar-thumb {
+    background: #D2873C;
+    border-radius: 3px;
+}
+
+/* Future: Map marker highlight animations */
+@keyframes marker-bounce {
+
+    0%,
+    100% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.1);
+    }
+}
+
+.map-marker-highlight {
+    animation: marker-bounce 0.6s ease-in-out;
+}
+
+/* Construction Readiness Timeline */
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Smooth scroll */
+.readiness-timeline {
+    scroll-behavior: smooth;
+}
+
+/* Stage hover effect */
+.readiness-stage {
+    transition: transform 0.3s ease;
+}
+
+.readiness-stage:hover {
+    transform: translateY(-4px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+    .readiness-timeline {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .readiness-stage {
+        margin-right: 2rem;
+    }
+
+    .readiness-stage:last-child {
+        margin-right: 0;
+    }
+}
+
+/* Animation for completed stages */
+@keyframes checkmark-appear {
+    0% {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.readiness-stage[data-is-completed="true"] svg {
+    animation: checkmark-appear 0.4s ease-out;
+}
+
+/* Restaurant Cards - Smooth transitions */
+.restaurant-card {
+    transition: transform 0.3s ease;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Ensure full height for images on desktop */
+@media (min-width: 640px) {
+    .restaurant-card .aspect-auto {
+        height: 100%;
+        min-height: 400px;
+    }
+}
+
+/* ===================================
+   CTA Investor Form Styles (Contact Form 7)
+   =================================== */
+
+.cta-form-wrapper {
+    max-width: 100%;
+}
+
+/* Form Container */
+.cta-form-wrapper .wpcf7-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    .cta-form-wrapper .wpcf7-form {
+        grid-template-columns: 1fr 1fr auto;
+        align-items: start;
+    }
+}
+
+/* Form Groups */
+.cta-form-wrapper .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* Labels */
+.cta-form-wrapper .form-group label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #593F1C;
+}
+
+/* Input Fields */
+.cta-form-wrapper .wpcf7-form-control.wpcf7-text,
+.cta-form-wrapper .wpcf7-form-control.wpcf7-tel {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-bottom: 2px solid #D2873C;
+    background: transparent;
+    font-size: 1rem;
+    color: #D2873C;
+    transition: all 0.3s ease;
+    font-family: 'Geologica', sans-serif;
+}
+
+.cta-form-wrapper .wpcf7-form-control.wpcf7-text::placeholder,
+.cta-form-wrapper .wpcf7-form-control.wpcf7-tel::placeholder {
+    color: #D2873C;
+    opacity: 0.7;
+}
+
+.cta-form-wrapper .wpcf7-form-control.wpcf7-text:focus,
+.cta-form-wrapper .wpcf7-form-control.wpcf7-tel:focus {
+    outline: none;
+    border-bottom-color: #593F1C;
+}
+
+/* Checkbox Container */
+.cta-form-wrapper .checkbox-group {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: start;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+/* Checkbox */
+.cta-form-wrapper .wpcf7-list-item {
+    margin: 0;
+}
+
+.cta-form-wrapper .wpcf7-list-item-label {
+    display: flex;
+    align-items: start;
+    gap: 0.75rem;
+    cursor: pointer;
+}
+
+.cta-form-wrapper input[type="checkbox"] {
+    width: 1.25rem;
+    height: 1.25rem;
+    flex-shrink: 0;
+    border: 2px solid #D2873C;
+    border-radius: 0.25rem;
+    cursor: pointer;
+    appearance: none;
+    background-color: transparent;
+    position: relative;
+    margin-top: 0.125rem;
+}
+
+.cta-form-wrapper input[type="checkbox"]:checked {
+    background-color: #D2873C;
+    border-color: #D2873C;
+}
+
+.cta-form-wrapper input[type="checkbox"]:checked::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 0.5rem;
+    height: 0.75rem;
+    border: solid #593F1C;
+    border-width: 0 2px 2px 0;
+    transform: translate(-50%, -60%) rotate(45deg);
+}
+
+.cta-form-wrapper .checkbox-group span {
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: #D2873C;
+}
+
+/* Submit Button */
+.cta-form-wrapper .wpcf7-submit {
+    padding: 1rem 3rem;
+    background: #D2873C;
+    color: #FFFCF6;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.125rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: 'Geologica', sans-serif;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(210, 135, 60, 0.3);
+}
+
+.cta-form-wrapper .wpcf7-submit:hover {
+    background: #B7822F;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(210, 135, 60, 0.4);
+}
+
+.cta-form-wrapper .wpcf7-submit:active {
+    transform: translateY(0);
+}
+
+/* Mobile Adjustments */
+@media (max-width: 767px) {
+    .cta-form-wrapper .wpcf7-form {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-form-wrapper .wpcf7-submit {
+        width: 100%;
+        padding: 1rem 2rem;
+    }
+}
+
+/* Validation Messages */
+.cta-form-wrapper .wpcf7-not-valid-tip {
+    font-size: 0.75rem;
+    color: #dc3545;
+    margin-top: 0.25rem;
+}
+
+.cta-form-wrapper .wpcf7-response-output {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.cta-form-wrapper .wpcf7-validation-errors {
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    color: #856404;
+}
+
+.cta-form-wrapper .wpcf7-mail-sent-ok {
+    background: #d4edda;
+    border: 1px solid #28a745;
+    color: #155724;
+}
+
+/* Spinner */
+.cta-form-wrapper .wpcf7-spinner {
+    margin-left: 0.5rem;
+}
+
+/* ===================================
+   Investment Features Cards
+   =================================== */
+
+.feature-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(210, 135, 60, 0.3);
+}
+
+/* Image zoom effect */
+.feature-card img {
+    will-change: transform;
+}
+
+/* Text slide-up effect */
+.feature-card h3 {
+    will-change: transform;
+}
+
+/* Responsive grid adjustments */
+@media (max-width: 767px) {
+    .feature-card {
+        aspect-ratio: 16 / 10;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .feature-card {
+        aspect-ratio: 1 / 1;
+    }
+}
+
+/* Stagger animation on load (optional) */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.feature-card {
+    animation: fadeInUp 0.6s ease-out backwards;
+}
+
+.feature-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.feature-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.feature-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.feature-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.feature-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.feature-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+/* Disable animations on mobile for performance */
+@media (max-width: 767px) {
+    .feature-card {
+        animation: none;
+    }
+}
+
+/* ===================================
+   Investor Benefits Section
+   =================================== */
+
+/* Benefit Item */
+.benefit-item {
+    transition: transform 0.3s ease;
+}
+
+.benefit-item:hover {
+    transform: translateY(-4px);
+}
+
+/* Icon hover effect */
+.benefit-item img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.benefit-item:hover img {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+/* Title hover effect */
+.benefit-item h3 {
+    transition: color 0.3s ease;
+}
+
+.benefit-item:hover h3 {
+    color: #EED0A0;
+}
+
+/* Staggered animation */
+@keyframes benefitFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.benefit-item {
+    animation: benefitFadeIn 0.6s ease-out backwards;
+}
+
+.benefit-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.benefit-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.benefit-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.benefit-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.benefit-item:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.benefit-item:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.benefit-item:nth-child(7) {
+    animation-delay: 0.7s;
+}
+
+.benefit-item:nth-child(8) {
+    animation-delay: 0.8s;
+}
+
+/* Disable animations on mobile */
+@media (max-width: 767px) {
+    .benefit-item {
+        animation: none;
+    }
+}
+
+/* Button hover effects */
+.benefits-button-primary:hover {
+    transform: translateY(-2px);
+}
+
+.benefits-button-secondary:hover {
+    transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 639px) {
+    .benefit-item {
+        text-align: center;
+    }
+
+    .benefit-item img {
+        margin: 0 auto;
+    }
+}
+
+/* ===================================
+   Partners Logos Section
+   =================================== */
+
+/* Partner Logo Card */
+.partner-logo-card {
+    transition: transform 0.3s ease;
+}
+
+.partner-logo-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Logo hover effects */
+.partner-logo-card img {
+    transition: all 0.4s ease;
+}
+
+/* Grayscale effect (optional) */
+.partner-logo-card img.filter.grayscale {
+    filter: grayscale(100%) opacity(0.7);
+}
+
+.partner-logo-card:hover img.filter.grayscale {
+    filter: grayscale(0%) opacity(1);
+}
+
+/* Staggered animation */
+@keyframes logoFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.partner-logo-card {
+    animation: logoFadeIn 0.5s ease-out backwards;
+}
+
+.partner-logo-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.partner-logo-card:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.partner-logo-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.partner-logo-card:nth-child(4) {
+    animation-delay: 0.25s;
+}
+
+.partner-logo-card:nth-child(5) {
+    animation-delay: 0.3s;
+}
+
+.partner-logo-card:nth-child(6) {
+    animation-delay: 0.35s;
+}
+
+.partner-logo-card:nth-child(7) {
+    animation-delay: 0.4s;
+}
+
+.partner-logo-card:nth-child(8) {
+    animation-delay: 0.45s;
+}
+
+/* Disable animations on mobile */
+@media (max-width: 767px) {
+    .partner-logo-card {
+        animation: none;
+    }
+}
+
+/* Mobile grid adjustments */
+@media (max-width: 639px) {
+    .partner-logo-card .aspect-\[3\/2\] {
+        aspect-ratio: 3 / 2;
+    }
+}
+
+/* ===================================
+   Latest News Section
+   =================================== */
+
+/* News Card */
+.news-card {
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image zoom effect */
+.news-card img {
+    will-change: transform;
+}
+
+/* Title hover effect */
+.news-card h3 {
+    transition: color 0.3s ease;
+}
+
+/* Staggered animation */
+@keyframes newsFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.news-card {
+    animation: newsFadeIn 0.6s ease-out backwards;
+}
+
+.news-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.news-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.news-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+/* Disable animations on mobile */
+@media (max-width: 767px) {
+    .news-card {
+        animation: none;
+    }
+}
+
+/* Aspect ratio for images */
+.news-card .aspect-video {
+    aspect-ratio: 16 / 9;
+}
+
+@media (max-width: 767px) {
+    .news-card .aspect-video {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+
+/* ===================================
+   Single Post Content Styles
+   =================================== */
+
+.post-content {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.post-content h2 {
+    color: #D2873C;
+    font-size: 32px;
+    font-weight: 600;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-family: 'Geologica', sans-serif;
+}
+
+.post-content h3 {
+    color: #EED0A0;
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    font-family: 'Geologica', sans-serif;
+}
+
+.post-content p {
+    margin-bottom: 1.5rem;
+}
+
+.post-content ul,
+.post-content ol {
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    list-style-position: outside;
+}
+
+.post-content ul {
+    list-style-type: disc;
+}
+
+.post-content ul li::marker {
+    color: #D2873C;
+}
+
+.post-content ol {
+    list-style-type: decimal;
+}
+
+.post-content li {
+    margin-bottom: 0.5rem;
+    padding-left: 0.5rem;
+}
+
+.post-content a {
+    color: #D2873C;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.post-content a:hover {
+    color: #EED0A0;
+}
+
+.post-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    margin: 2rem 0;
+}
+
+.post-content blockquote {
+    border-left: 4px solid #D2873C;
+    padding-left: 1.5rem;
+    margin: 2rem 0;
+    font-style: italic;
+    color: #EED0A0;
+}
+
+.post-content strong {
+    color: #D2873C;
+    font-weight: 600;
+}
+
+/* Pagination styles (already added above) */

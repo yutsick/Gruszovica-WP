@@ -1,0 +1,1000 @@
+{
+  "key": "group_page_sections",
+  "title": "Секції сторінки",
+  "fields": [
+    {
+      "key": "field_flex_sections",
+      "label": "Секції",
+      "name": "sections",
+      "type": "flexible_content",
+      "button_label": "Додати блок",
+      "layouts": [
+
+        {
+          "key": "layout_hero",
+          "name": "hero",
+          "label": "Hero",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_hero_bg_image",
+              "label": "Фонове зображення",
+              "name": "hero_bg_image",
+              "type": "image",
+              "return_format": "array",
+              "preview_size": "large",
+              "required": 1
+            },
+            {
+              "key": "field_hero_title",
+              "label": "Заголовок",
+              "name": "hero_title",
+              "type": "text",
+              "required": 1
+            },
+            {
+              "key": "field_hero_highlight",
+              "label": "Підсвітка в заголовку",
+              "name": "hero_highlight",
+              "type": "text",
+              "required": 1
+            },
+            {
+              "key": "field_hero_payback",
+              "label": "Окупність",
+              "name": "hero_payback",
+              "type": "text"
+            },
+            {
+              "key": "field_hero_cta_primary",
+              "label": "Основна кнопка",
+              "name": "hero_cta_primary",
+              "type": "link"
+            },
+            {
+              "key": "field_hero_cta_secondary",
+              "label": "Додаткова кнопка",
+              "name": "hero_cta_secondary",
+              "type": "link"
+            },
+            {
+              "key": "field_hero_location_text",
+              "label": "Текст локації",
+              "name": "hero_location_text",
+              "type": "wysiwyg"
+            }
+          ]
+        },
+
+        {
+          "key": "layout_about",
+          "name": "about",
+          "label": "About",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_about_title",
+              "label": "Заголовок",
+              "name": "about_title",
+              "type": "text",
+              "required": 1
+            },
+            {
+              "key": "field_about_text",
+              "label": "Текст",
+              "name": "about_text",
+              "type": "wysiwyg",
+              "required": 1
+            }
+          ]
+        },
+
+        {
+          "key": "layout_houses_section",
+          "name": "layout-houses",
+          "label": "Будиночки — інвестиційні пропозиції",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_houses",
+              "label": "Будиночки",
+              "name": "houses",
+              "type": "repeater",
+              "instructions": "Додайте інвестиційні пропозиції будиночків",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати будиночок",
+              "sub_fields": [
+                {
+                  "key": "field_house_title",
+                  "label": "Назва будиночка",
+                  "name": "title",
+                  "type": "text",
+                  "required": 1,
+                  "placeholder": "Гірська Світлиця"
+                },
+                {
+                  "key": "field_house_area",
+                  "label": "Площа (м²)",
+                  "name": "area",
+                  "type": "number",
+                  "required": 1,
+                  "default_value": 32,
+                  "min": 10,
+                  "step": 1
+                },
+                {
+                  "key": "field_house_description",
+                  "label": "Опис",
+                  "name": "description",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 3
+                },
+                {
+                  "key": "field_house_price_per_meter",
+                  "label": "Ціна за м² ($)",
+                  "name": "price_per_meter",
+                  "type": "number",
+                  "required": 1,
+                  "default_value": 1990
+                },
+                {
+                  "key": "field_house_total_price",
+                  "label": "Повна вартість ($)",
+                  "name": "total_price",
+                  "type": "number",
+                  "required": 1,
+                  "default_value": 63680
+                },
+                {
+                  "key": "field_house_occupancy",
+                  "label": "Прогнозована завантаженість (%)",
+                  "name": "occupancy",
+                  "type": "text",
+                  "required": 1,
+                  "placeholder": "65-70"
+                },
+                {
+                  "key": "field_house_income_year",
+                  "label": "Дохід в рік ($)",
+                  "name": "income_year",
+                  "type": "number",
+                  "required": 1,
+                  "default_value": 7600
+                },
+                {
+                  "key": "field_house_income_month",
+                  "label": "Дохід на місяць ($)",
+                  "name": "income_month",
+                  "type": "number",
+                  "required": 1,
+                  "default_value": 633
+                },
+                {
+                  "key": "field_house_profitability",
+                  "label": "Дохідність (%)",
+                  "name": "profitability",
+                  "type": "number",
+                  "required": 1,
+                  "default_value": 12
+                },
+                {
+                  "key": "field_house_images",
+                  "label": "Галерея зображень",
+                  "name": "images",
+                  "type": "gallery",
+                  "required": 1,
+                  "return_format": "array",
+                  "preview_size": "medium",
+                  "min": 1,
+                  "max": 10
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_spa_wellness",
+          "name": "spa-wellness",
+          "label": "СПА та оздоровлення (Tabs)",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_spa_title",
+              "label": "Заголовок",
+              "name": "spa_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "СПА та оздоровлення"
+            },
+            {
+              "key": "field_spa_subtitle",
+              "label": "Підзаголовок",
+              "name": "spa_subtitle",
+              "type": "text",
+              "default_value": "Простір повного перезавантаження"
+            },
+            {
+              "key": "field_spa_tabs",
+              "label": "Таби",
+              "name": "spa_tabs",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати таб",
+              "sub_fields": [
+                {
+                  "key": "field_spa_tab_title",
+                  "label": "Назва табу",
+                  "name": "tab_title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_spa_tab_icon",
+                  "label": "Іконка",
+                  "name": "icon",
+                  "type": "image",
+                  "return_format": "array"
+                },
+                {
+                  "key": "field_spa_tab_description",
+                  "label": "Опис",
+                  "name": "description",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 4
+                },
+                {
+                  "key": "field_spa_tab_images",
+                  "label": "Галерея зображень",
+                  "name": "images",
+                  "type": "gallery",
+                  "required": 1,
+                  "return_format": "array",
+                  "min": 1,
+                  "max": 10
+                },
+                {
+                  "key": "field_spa_tab_stats",
+                  "label": "Статистика/Особливості",
+                  "name": "stats",
+                  "type": "repeater",
+                  "layout": "table",
+                  "button_label": "Додати показник",
+                  "sub_fields": [
+                    {
+                      "key": "field_spa_stat_icon",
+                      "label": "Іконка",
+                      "name": "icon",
+                      "type": "image",
+                      "return_format": "array"
+                    },
+                    {
+                      "key": "field_spa_stat_label",
+                      "label": "Назва",
+                      "name": "label",
+                      "type": "text",
+                      "required": 1
+                    },
+                    {
+                      "key": "field_spa_stat_value",
+                      "label": "Значення",
+                      "name": "value",
+                      "type": "text",
+                      "required": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_events_conference",
+          "name": "events-conference",
+          "label": "Заходи та конференц-сервіс (Tabs)",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_events_title",
+              "label": "Заголовок",
+              "name": "events_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Заходи та конференц-сервіс"
+            },
+            {
+              "key": "field_events_subtitle",
+              "label": "Підзаголовок",
+              "name": "events_subtitle",
+              "type": "text"
+            },
+            {
+              "key": "field_events_tabs",
+              "label": "Таби",
+              "name": "events_tabs",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати таб",
+              "sub_fields": [
+                {
+                  "key": "field_events_tab_title",
+                  "label": "Назва табу",
+                  "name": "tab_title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_events_tab_icon",
+                  "label": "Іконка",
+                  "name": "icon",
+                  "type": "image",
+                  "return_format": "array"
+                },
+                {
+                  "key": "field_events_tab_description",
+                  "label": "Опис",
+                  "name": "description",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 4
+                },
+                {
+                  "key": "field_events_tab_images",
+                  "label": "Галерея зображень",
+                  "name": "images",
+                  "type": "gallery",
+                  "required": 1,
+                  "return_format": "array",
+                  "min": 1,
+                  "max": 10
+                },
+                {
+                  "key": "field_events_tab_stats",
+                  "label": "Статистика",
+                  "name": "stats",
+                  "type": "repeater",
+                  "layout": "table",
+                  "button_label": "Додати показник",
+                  "sub_fields": [
+                    {
+                      "key": "field_events_stat_icon",
+                      "label": "Іконка",
+                      "name": "icon",
+                      "type": "image",
+                      "return_format": "array"
+                    },
+                    {
+                      "key": "field_events_stat_label",
+                      "label": "Назва",
+                      "name": "label",
+                      "type": "text",
+                      "required": 1
+                    },
+                    {
+                      "key": "field_events_stat_value",
+                      "label": "Значення",
+                      "name": "value",
+                      "type": "text",
+                      "required": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_restaurants",
+          "name": "restaurants",
+          "label": "Ресторани, кав'ярні, дистилярня",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_restaurants_title",
+              "label": "Заголовок",
+              "name": "restaurants_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Ресторани, кав'ярні, дистилярня"
+            },
+            {
+              "key": "field_restaurants_items",
+              "label": "Заклади",
+              "name": "restaurants_items",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати заклад",
+              "sub_fields": [
+                {
+                  "key": "field_restaurant_title",
+                  "label": "Назва",
+                  "name": "title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_restaurant_description",
+                  "label": "Опис",
+                  "name": "description",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 4
+                },
+                {
+                  "key": "field_restaurant_images",
+                  "label": "Галерея зображень",
+                  "name": "images",
+                  "type": "gallery",
+                  "required": 1,
+                  "return_format": "array",
+                  "min": 2,
+                  "max": 5
+                },
+                {
+                  "key": "field_restaurant_features",
+                  "label": "Особливості",
+                  "name": "features",
+                  "type": "repeater",
+                  "layout": "table",
+                  "button_label": "Додати особливість",
+                  "sub_fields": [
+                    {
+                      "key": "field_restaurant_feature_icon",
+                      "label": "Іконка",
+                      "name": "icon",
+                      "type": "image",
+                      "return_format": "array"
+                    },
+                    {
+                      "key": "field_restaurant_feature_text",
+                      "label": "Текст",
+                      "name": "text",
+                      "type": "text",
+                      "required": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_construction_readiness",
+          "name": "construction-readiness",
+          "label": "Будівельна готовність (Timeline)",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_readiness_title",
+              "label": "Заголовок",
+              "name": "readiness_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Будівельна готовність"
+            },
+            {
+              "key": "field_readiness_decoration",
+              "label": "Декоративне зображення (гілка)",
+              "name": "readiness_decoration",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_readiness_stages",
+              "label": "Етапи будівництва",
+              "name": "readiness_stages",
+              "type": "repeater",
+              "required": 1,
+              "layout": "table",
+              "button_label": "Додати етап",
+              "sub_fields": [
+                {
+                  "key": "field_stage_title",
+                  "label": "Назва етапу",
+                  "name": "title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_stage_icon",
+                  "label": "Іконка",
+                  "name": "icon",
+                  "type": "image",
+                  "return_format": "array",
+                  "required": 1
+                },
+                {
+                  "key": "field_stage_is_completed",
+                  "label": "Завершено",
+                  "name": "is_completed",
+                  "type": "true_false",
+                  "default_value": 0,
+                  "ui": 1
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_complex_map",
+          "name": "complex-map",
+          "label": "Мапа комплексу",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_map_title",
+              "label": "Заголовок",
+              "name": "map_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Мапа комплексу"
+            },
+            {
+              "key": "field_map_image_desktop",
+              "label": "Зображення мапи (Desktop)",
+              "name": "map_image_desktop",
+              "type": "image",
+              "return_format": "array",
+              "required": 1
+            },
+            {
+              "key": "field_map_image_mobile",
+              "label": "Зображення мапи (Mobile)",
+              "name": "map_image_mobile",
+              "type": "image",
+              "return_format": "array",
+              "required": 1
+            },
+            {
+              "key": "field_map_decoration",
+              "label": "Декоративне зображення (гілка)",
+              "name": "map_decoration",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_map_legend_categories",
+              "label": "Категорії легенди",
+              "name": "map_legend_categories",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати категорію",
+              "sub_fields": [
+                {
+                  "key": "field_legend_category_title",
+                  "label": "Назва категорії",
+                  "name": "category_title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_legend_items",
+                  "label": "Елементи",
+                  "name": "items",
+                  "type": "repeater",
+                  "layout": "table",
+                  "button_label": "Додати елемент",
+                  "sub_fields": [
+                    {
+                      "key": "field_legend_item_icon",
+                      "label": "Іконка",
+                      "name": "icon",
+                      "type": "image",
+                      "return_format": "array"
+                    },
+                    {
+                      "key": "field_legend_item_text",
+                      "label": "Текст",
+                      "name": "text",
+                      "type": "text",
+                      "required": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_cta_investor",
+          "name": "cta-investor",
+          "label": "CTA Інвестор (форма)",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_cta_title",
+              "label": "Заголовок",
+              "name": "cta_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Стань власником будиночку в Карпатах з капіталізацією до 35%"
+            },
+            {
+              "key": "field_cta_calculator_button",
+              "label": "Кнопка калькулятора",
+              "name": "cta_calculator_button",
+              "type": "link",
+              "required": 1
+            },
+            {
+              "key": "field_cta_background_image",
+              "label": "Фонове зображення",
+              "name": "cta_background_image",
+              "type": "image",
+              "return_format": "array",
+              "required": 1
+            },
+            {
+              "key": "field_cta_decoration",
+              "label": "Декорація (груша)",
+              "name": "cta_decoration",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_cta_form_shortcode",
+              "label": "Шорткод Contact Form 7",
+              "name": "cta_form_shortcode",
+              "type": "text",
+              "instructions": "Вставте шорткод форми, наприклад: [contact-form-7 id=\"123\"]",
+              "required": 1,
+              "placeholder": "[contact-form-7 id=\"123\"]"
+            }
+          ]
+        },
+
+        {
+          "key": "layout_seasons_slider",
+          "name": "seasons-slider",
+          "label": "Всесезонний простір (Slider)",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_seasons_title",
+              "label": "Заголовок",
+              "name": "seasons_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Всесезонний простір для вражень"
+            },
+            {
+              "key": "field_seasons_subtitle",
+              "label": "Підзаголовок",
+              "name": "seasons_subtitle",
+              "type": "text"
+            },
+            {
+              "key": "field_seasons_slides",
+              "label": "Слайди",
+              "name": "seasons_slides",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати слайд",
+              "sub_fields": [
+                {
+                  "key": "field_season_slide_image",
+                  "label": "Зображення",
+                  "name": "image",
+                  "type": "image",
+                  "return_format": "array",
+                  "required": 1
+                },
+                {
+                  "key": "field_season_slide_title",
+                  "label": "Заголовок",
+                  "name": "title",
+                  "type": "text",
+                  "required": 1
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_investment_features",
+          "name": "investment-features",
+          "label": "Особливості інвестування",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_features_title",
+              "label": "Заголовок",
+              "name": "features_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Особливості інвестування в GRUSZOVICA"
+            },
+            {
+              "key": "field_features_decoration",
+              "label": "Декорація (груша)",
+              "name": "features_decoration",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_features_items",
+              "label": "Особливості",
+              "name": "features_items",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати особливість",
+              "sub_fields": [
+                {
+                  "key": "field_feature_image",
+                  "label": "Фонове зображення",
+                  "name": "image",
+                  "type": "image",
+                  "return_format": "array",
+                  "required": 1
+                },
+                {
+                  "key": "field_feature_text",
+                  "label": "Текст",
+                  "name": "text",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 3
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_investor_benefits",
+          "name": "investor-benefits",
+          "label": "Переваги для інвестора",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_benefits_title",
+              "label": "Заголовок",
+              "name": "benefits_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Переваги для інвестора"
+            },
+            {
+              "key": "field_benefits_bg_image",
+              "label": "Фонове зображення (камінь)",
+              "name": "benefits_bg_image",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_benefits_button_primary",
+              "label": "Основна кнопка",
+              "name": "benefits_button_primary",
+              "type": "link"
+            },
+            {
+              "key": "field_benefits_button_secondary",
+              "label": "Кнопка калькулятора",
+              "name": "benefits_button_secondary",
+              "type": "link"
+            },
+            {
+              "key": "field_benefits_items",
+              "label": "Переваги",
+              "name": "benefits_items",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати перевагу",
+              "sub_fields": [
+                {
+                  "key": "field_benefit_icon",
+                  "label": "Іконка",
+                  "name": "icon",
+                  "type": "image",
+                  "return_format": "array"
+                },
+                {
+                  "key": "field_benefit_title",
+                  "label": "Заголовок",
+                  "name": "title",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_benefit_description",
+                  "label": "Опис",
+                  "name": "description",
+                  "type": "textarea",
+                  "required": 1,
+                  "rows": 3
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_team_partners",
+          "name": "team-partners",
+          "label": "Команда та партнери",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_team_title",
+              "label": "Заголовок",
+              "name": "team_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Команда та партнери"
+            },
+            {
+              "key": "field_team_decoration",
+              "label": "Декорація (груші)",
+              "name": "team_decoration",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_team_members",
+              "label": "Члени команди",
+              "name": "team_members",
+              "type": "repeater",
+              "required": 1,
+              "layout": "block",
+              "button_label": "Додати члена команди",
+              "sub_fields": [
+                {
+                  "key": "field_member_photo",
+                  "label": "Фото",
+                  "name": "photo",
+                  "type": "image",
+                  "return_format": "array",
+                  "required": 1
+                },
+                {
+                  "key": "field_member_name",
+                  "label": "Ім'я",
+                  "name": "name",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_member_position",
+                  "label": "Посада",
+                  "name": "position",
+                  "type": "text",
+                  "required": 1
+                },
+                {
+                  "key": "field_member_subtitle",
+                  "label": "Підзаголовок",
+                  "name": "subtitle",
+                  "type": "text"
+                },
+                {
+                  "key": "field_member_description",
+                  "label": "Опис",
+                  "name": "description",
+                  "type": "wysiwyg",
+                  "required": 1,
+                  "tabs": "visual",
+                  "toolbar": "basic",
+                  "media_upload": 0
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_partners_logos",
+          "name": "partners-logos",
+          "label": "Партнери (Логотипи)",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_partners_title",
+              "label": "Заголовок (опціонально)",
+              "name": "partners_title",
+              "type": "text"
+            },
+            {
+              "key": "field_partners_decoration_top",
+              "label": "Декорація зверху (груші)",
+              "name": "partners_decoration_top",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_partners_decoration_bottom",
+              "label": "Декорація знизу (коза) - mobile",
+              "name": "partners_decoration_bottom",
+              "type": "image",
+              "return_format": "array"
+            },
+            {
+              "key": "field_partners_logos",
+              "label": "Логотипи",
+              "name": "partners_logos",
+              "type": "repeater",
+              "required": 1,
+              "layout": "table",
+              "button_label": "Додати логотип",
+              "sub_fields": [
+                {
+                  "key": "field_partner_logo",
+                  "label": "Логотип",
+                  "name": "logo",
+                  "type": "image",
+                  "return_format": "array",
+                  "required": 1
+                }
+              ]
+            }
+          ]
+        },
+
+        {
+          "key": "layout_latest_news",
+          "name": "latest-news",
+          "label": "Останні новини",
+          "display": "block",
+          "sub_fields": [
+            {
+              "key": "field_news_title",
+              "label": "Заголовок",
+              "name": "news_title",
+              "type": "text",
+              "required": 1,
+              "default_value": "Останні новини"
+            },
+            {
+              "key": "field_news_posts_count",
+              "label": "Кількість постів",
+              "name": "news_posts_count",
+              "type": "number",
+              "default_value": 3,
+              "min": 1,
+              "max": 12
+            },
+            {
+              "key": "field_news_button",
+              "label": "Кнопка 'Всі статті'",
+              "name": "news_button",
+              "type": "link",
+              "required": 1
+            },
+            {
+              "key": "field_news_decoration",
+              "label": "Декорація (коза)",
+              "name": "news_decoration",
+              "type": "image",
+              "return_format": "array"
+            }
+          ]
+        }
+
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "page"
+      }
+    ]
+  ]
+}
