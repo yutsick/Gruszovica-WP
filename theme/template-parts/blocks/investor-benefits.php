@@ -88,7 +88,7 @@ $button_secondary = get_sub_field('benefits_button_secondary');
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4 md:gap-6">
                     <?php if($button_primary): ?>
                         <a href="<?php echo esc_url($button_primary['url']); ?>" 
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-gold text-white rounded-full font-medium text-base md:text-lg hover:bg-gold-dark transition-all duration-300 shadow-lg hover:shadow-xl"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-gold text-white rounded-[10px] font-medium text-base md:text-lg hover:bg-gold-dark transition-all duration-300 shadow-lg hover:shadow-xl"
                            <?php if($button_primary['target']): ?>target="<?php echo esc_attr($button_primary['target']); ?>"<?php endif; ?>>
                             <?php echo esc_html($button_primary['title']); ?>
                         </a>
@@ -96,7 +96,7 @@ $button_secondary = get_sub_field('benefits_button_secondary');
 
                     <?php if($button_secondary): ?>
                         <a href="<?php echo esc_url($button_secondary['url']); ?>" 
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-transparent border-2 border-gold text-gold rounded-full font-medium text-base md:text-lg hover:bg-gold hover:text-green transition-all duration-300"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-transparent border-2 border-gold text-gold rounded-[10px] font-medium text-base md:text-lg hover:bg-gold hover:text-green transition-all duration-300"
                            <?php if($button_secondary['target']): ?>target="<?php echo esc_attr($button_secondary['target']); ?>"<?php endif; ?>>
                             <!-- Calculator Icon -->
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

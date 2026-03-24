@@ -48,7 +48,7 @@ $form_shortcode = get_sub_field('cta_form_shortcode');
                     <!-- Calculator Button -->
                     <?php if($calculator_button): ?>
                         <a id="modalInvest" href="<?php echo esc_url($calculator_button['url']); ?>" 
-                           class="inline-flex items-center gap-3 px-8 py-4 bg-green text-white rounded-full font-medium text-base md:text-lg mb-8 hover:bg-green-dark transition-all duration-300 shadow-lg hover:shadow-xl"
+                           class="inline-flex items-center gap-3 px-8 py-4 bg-green text-white rounded-[10px] font-medium text-base md:text-lg mb-8 hover:bg-green-dark transition-all duration-300 shadow-lg hover:shadow-xl"
                            <?php if($calculator_button['target']): ?>target="<?php echo esc_attr($calculator_button['target']); ?>"<?php endif; ?>>
                             <!-- Calculator Icon -->
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

@@ -45,7 +45,7 @@ $block_id = 'gruszovica-' . uniqid();
                     <h2 class="text-2xl md:text-[28px] font-bold  not-only:leading-tight mb-5"><?= $title; ?></h2>
                     <p class="md:text-[21px] text-[17px]"><?= $subtitle; ?></p>
                 </div>
-                <button class="js-gruszovica-open shrink-0 px-8 py-3 border border-[#EED0A0] rounded-full text-[#EED0A0] text-[17px] bg-transparent cursor-pointer transition-all duration-300 hover:bg-white/15 hover:border-white whitespace-nowrap"
+                <button class="js-gruszovica-open shrink-0 px-8 py-3 border border-[#EED0A0] rounded-[10px] text-[#EED0A0] text-[17px] bg-transparent cursor-pointer transition-all duration-300 hover:bg-white/15 hover:border-white whitespace-nowrap"
                         data-target="<?= $block_id; ?>-modal">
                     <?= esc_html($cta_text); ?>
                 </button>

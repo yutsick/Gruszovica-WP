@@ -42,7 +42,6 @@ Underscores and Varia are distributed under the terms of the GNU GPL v2 or later
   --spacing: 0.25rem;
   --container-sm: 24rem;
   --container-xl: 36rem;
-  --container-2xl: 42rem;
   --container-3xl: 48rem;
   --container-4xl: 56rem;
   --container-7xl: 80rem;
@@ -347,6 +346,9 @@ body {
 .top-0 {
   top: calc(var(--spacing) * 0);
 }
+.top-1\/2 {
+  top: calc(1/2 * 100%);
+}
 .top-4 {
   top: calc(var(--spacing) * 4);
 }
@@ -364,6 +366,9 @@ body {
 }
 .right-0 {
   right: calc(var(--spacing) * 0);
+}
+.right-1\/2 {
+  right: calc(1/2 * 100%);
 }
 .right-4 {
   right: calc(var(--spacing) * 4);
@@ -1420,6 +1425,10 @@ body {
   --tw-translate-x: calc(calc(1/2 * 100%) * -1);
   translate: var(--tw-translate-x) var(--tw-translate-y);
 }
+.-translate-y-1\/2 {
+  --tw-translate-y: calc(calc(1/2 * 100%) * -1);
+  translate: var(--tw-translate-x) var(--tw-translate-y);
+}
 .translate-y-0 {
   --tw-translate-y: calc(var(--spacing) * 0);
   translate: var(--tw-translate-x) var(--tw-translate-y);
@@ -1525,11 +1534,11 @@ body {
 .overflow-hidden {
   overflow: hidden;
 }
-.overflow-x-auto {
-  overflow-x: auto;
-}
 .overflow-x-hidden {
   overflow-x: hidden;
+}
+.overflow-x-scroll {
+  overflow-x: scroll;
 }
 .overflow-y-auto {
   overflow-y: auto;
@@ -1623,12 +1632,6 @@ body {
 }
 .bg-\[\#25583F\] {
   background-color: #25583F;
-}
-.bg-\[\#69471B\] {
-  background-color: #69471B;
-}
-.bg-\[\#69471B\]\/60 {
-  background-color: color-mix(in oklab, #69471B 60%, transparent);
 }
 .bg-\[\#C8843A\] {
   background-color: #C8843A;
@@ -2511,6 +2514,11 @@ body {
   }
 }
 @media (width >= 48rem) {
+  .md\:mb-10 {
+    margin-bottom: calc(var(--spacing) * 10);
+  }
+}
+@media (width >= 48rem) {
   .md\:mb-12 {
     margin-bottom: calc(var(--spacing) * 12);
   }
@@ -2671,16 +2679,6 @@ body {
   }
 }
 @media (width >= 48rem) {
-  .md\:max-w-2xl {
-    max-width: var(--container-2xl);
-  }
-}
-@media (width >= 48rem) {
-  .md\:max-w-3xl {
-    max-width: var(--container-3xl);
-  }
-}
-@media (width >= 48rem) {
   .md\:max-w-xl {
     max-width: var(--container-xl);
   }
@@ -2719,6 +2717,11 @@ body {
 @media (width >= 48rem) {
   .md\:items-end {
     align-items: flex-end;
+  }
+}
+@media (width >= 48rem) {
+  .md\:justify-between {
+    justify-content: space-between;
   }
 }
 @media (width >= 48rem) {
@@ -2847,11 +2850,6 @@ body {
   }
 }
 @media (width >= 48rem) {
-  .md\:text-left {
-    text-align: left;
-  }
-}
-@media (width >= 48rem) {
   .md\:text-start {
     text-align: start;
   }
@@ -2914,11 +2912,6 @@ body {
   }
 }
 @media (width >= 48rem) {
-  .md\:text-\[24px\] {
-    font-size: 24px;
-  }
-}
-@media (width >= 48rem) {
   .md\:text-\[28px\] {
     font-size: 28px;
   }
@@ -2931,11 +2924,6 @@ body {
 @media (width >= 48rem) {
   .md\:text-\[42px\] {
     font-size: 42px;
-  }
-}
-@media (width >= 48rem) {
-  .md\:text-\[45px\] {
-    font-size: 45px;
   }
 }
 @media (width >= 48rem) {
@@ -3191,12 +3179,6 @@ body {
 }
 .readiness-timeline {
   scroll-behavior: smooth;
-}
-.readiness-stage {
-  transition: transform 0.3s ease;
-}
-.readiness-stage:hover {
-  transform: translateY(-4px);
 }
 @media (max-width: 767px) {
   .readiness-timeline {

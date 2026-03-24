@@ -108,14 +108,7 @@
     scroll-behavior: smooth;
 }
 
-/* Stage hover effect */
-.readiness-stage {
-    transition: transform 0.3s ease;
-}
 
-.readiness-stage:hover {
-    transform: translateY(-4px);
-}
 
 /* Responsive adjustments */
 @media (max-width: 767px) {

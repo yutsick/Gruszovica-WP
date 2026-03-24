@@ -43,7 +43,7 @@
 		<?php $phone = get_field('phone', 'option'); ?>
 		<?php if ($phone): ?>
 			<a href="tel:<?= preg_replace('/\s+/', '', esc_attr($phone)); ?>"
-			   class="flex items-center gap-3 px-6 py-3 rounded-full
+			   class="flex items-center gap-3 px-6 py-3 rounded-[10px]
 			          border border-gold
 			          text-white font-semibold">
 				<?= esc_html($phone); ?>
@@ -102,7 +102,7 @@
 
 		<?php if ($phone): ?>
 			<a href="tel:<?= preg_replace('/\s+/', '', esc_attr($phone)); ?>"
-			   class="my-12 px-8 py-4 rounded-full
+			   class="my-12 px-8 py-4 rounded-[10px]
 			          border border-gold
 			          text-white font-semibold">
 				<?= esc_html($phone); ?>

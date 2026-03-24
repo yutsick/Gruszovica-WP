@@ -36,7 +36,7 @@
 
 	<div class="max-w-7xl mx-auto flex justify-between items-stretch md:items-end min-h-[530px] md:h-[660px] ">
 
-		<div class="md:h-full relative pt-10 pb-4 md:pb-20 flex flex-col justify-between z-10 px-4   text-white ">
+		<div class="md:h-full relative pt-10 pb-4 md:pb-20 flex flex-col md:justify-between z-10 px-4   text-white ">
 
 
 
@@ -46,11 +46,11 @@
 
 					data-open-calculator
 
-					class="inline-flex items-center gap-3 px-6 py-3 rounded-[10px]
+					class="text-[18px] inline-flex items-center gap-3 px-6 py-3 rounded-[10px]
 
 						bg-green border border-gold
 
-						text-white font-semibold mb-10 cursor-pointer w-fit">
+						text-white font-semibold md:mb-10 mb-4 cursor-pointer w-fit">
 				<span>
 					<img src="<?= get_template_directory_uri();?>/assets/images/icon-calc.png" alt="">
 				</span>
@@ -96,7 +96,7 @@
 
 
 
-				<div class="mt-12 hidden md:flex flex-col lg:flex-row gap-6 text-[15px] md:text-[17px]">
+				<div class="mt-12 hidden md:flex flex-col lg:flex-row gap-6 text-[18px] ">
 
 
 
@@ -104,7 +104,7 @@
 
 						<a href="<?= esc_url($cta1['url']); ?>"
 
-						class="px-8 py-4 rounded-[10px] bg-green
+						class="text-[18px] px-8 py-4 rounded-[10px] bg-green
 
 								text-white font-semibold text-center getInvestOffer" >
 
@@ -120,7 +120,7 @@
 
 						<a href="<?= esc_url($cta2['url']); ?>"
 
-						class="px-8 py-4 rounded-[10px] border border-gold-light
+						class="text-[18px] px-8 py-4 rounded-[10px] border border-gold-light
 
 								text-gold-light font-semibold text-center">
 
@@ -176,7 +176,7 @@
 
 </div>
 
-	<div class="mt-6 mb-4 md:hidden flex flex-col lg:flex-row gap-6 text-[15px] ">
+	<div class="mt-6 mb-4 md:hidden flex flex-col lg:flex-row gap-6 text-[15px] text-[18px]">
 
 
 

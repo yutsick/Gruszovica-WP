@@ -177,7 +177,7 @@
     font-size: 24px;
     font-weight: 600;
 
-    border-radius: 9999px;
+    border-radius: 10px;
     cursor: pointer;
     transition: all 0.3s;
     margin-top: 0.5rem;

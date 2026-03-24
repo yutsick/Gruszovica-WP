@@ -21,7 +21,7 @@ $houses = get_sub_field('houses');
     <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl">
 
         <div class="text-center text-[#D2873C] text-[24px] md:text-[42px] font-semibold">Інвестиційна пропозиція</div>
-        <div class="w-fit mx-auto bg-[#25583F] rounded-full px-6 py-4 text-[15px] text-[#EED0A0] mt-6 mb-10">1 черга 15 будинків</div>
+        <div class="w-fit mx-auto bg-[#25583F] rounded-[10px] px-6 py-4 text-[15px] text-[#EED0A0] mt-6 mb-10">1 черга 15 будинків</div>
 
         <?php if($houses): ?>
 

@@ -35,9 +35,9 @@ $gastro_stats    = get_sub_field('gastro_stats');
                     <?php endif; ?>
 
                     <!-- Tab Buttons -->
-                    <div class="flex flex-wrap gap-3 md:gap-4 mb-8">
+                    <div class="tab-buttons flex flex-wrap gap-3 md:gap-4 mb-8">
                         <?php foreach ($tabs as $index => $tab) : ?>
-                            <button class="w-full md:w-fit gastro-tab-btn px-6 py-3 rounded-full border-2 transition-all duration-300 flex items-center gap-2 text-base md:text-lg font-medium justify-center <?php echo $index === 0 ? 'bg-green text-gold border-gold' : 'bg-transparent text-gold border-gold hover:bg-green'; ?>"
+                            <button class="w-full gastro-tab-btn px-6 py-3 rounded-[10px] border-2 transition-all duration-300 flex items-center gap-2 text-base md:text-lg font-medium justify-center <?php echo $index === 0 ? 'bg-green text-gold border-gold' : 'bg-transparent text-gold border-gold hover:bg-green'; ?>"
                                     data-gastro-tab="<?php echo $index; ?>"
                                     onclick="switchGastroTab(<?php echo $index; ?>)">
                                 <?php if ($tab['icon']) : ?>

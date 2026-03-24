@@ -156,6 +156,7 @@ function gruszovica_scripts() {
 	wp_enqueue_style( 'swiper', 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css', array(), GRUSZOVICA_VERSION );
 	wp_enqueue_script( 'gruszovica-script', get_template_directory_uri() . '/js/script.min.js', array(), GRUSZOVICA_VERSION, true );
 	wp_enqueue_script( 'swipert', 'https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js', array(), GRUSZOVICA_VERSION, true );
+	wp_enqueue_script( 'gruszovica-main',  get_template_directory_uri().'/js/main.js', array(), GRUSZOVICA_VERSION, true );
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );
